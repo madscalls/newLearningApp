@@ -1,0 +1,46 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 48px;
+}
+
+.content-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+}
+
+.content-text {
+  color: var(--gray-text);
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 48px;
+}
+
+.content-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+}
+
+.content-text {
+  color: var(--gray-text);
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
